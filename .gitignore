@@ -6,3 +6,4 @@ node_modules/
 *.db*
 *.sqlite*
 *.log
+!.dev.vars.example
